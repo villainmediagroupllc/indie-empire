@@ -47,6 +47,16 @@ Report suspected security vulnerabilities privately to villainmediagroupllc@gmai
 == Public media and retention ==
 Unpublishing an EPK or release does not revoke direct access to public WordPress attachment URLs. Do not upload confidential files to public media storage. Staff admission records and assignments may be retained for security and accountability; privacy requests do not automatically erase them.
 
+== Screenshots ==
+1. Empire HQ dashboard: business identity, plugin status, data protection, and diagnostics.
+2. Empire Roster: manage solo artists, groups, producers, and roster status.
+3. Empire Music: manage and publish music releases.
+4. Empire Press: configure an electronic press kit, custom PDF, career highlights, media links, and booking details.
+5. Public artist profile with biography, social links, and discography.
+6. Web EPK with biography, catalog statistics, career highlights, and booking information.
+7. Public music catalog with release artwork and the persistent audio player.
+8. Empire Live: manage and publish events.
+
 == Changelog ==
 = 1.4.1 =
 * Include uploaded custom EPK PDFs in portable exports and safely remap only restored PDF attachments on import.
