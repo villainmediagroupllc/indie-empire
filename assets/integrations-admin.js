@@ -1,0 +1,1 @@
+document.addEventListener('click',async e=>{const b=e.target.closest('.ie-copy');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=wp.i18n.__('Copied', 'indie-empire');}catch(e){b.textContent=wp.i18n.__('Select and copy code manually', 'indie-empire');}});

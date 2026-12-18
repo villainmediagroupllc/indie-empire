@@ -1,0 +1,62 @@
+.ie-public-main{max-width:1200px;margin:0 auto;padding:32px 20px}.ie-public{--ie-accent:#d71920;color:#f5f5f5;background:#101010;padding:clamp(16px,4vw,40px);border-radius:12px;overflow-wrap:anywhere}.ie-public h1,.ie-public h2,.ie-public h3{color:#fff}.ie-public h2{border-bottom:3px solid var(--ie-accent);padding-bottom:8px;margin-top:32px}.ie-public a{color:#fff;text-decoration:underline}.ie-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:20px}.ie-tile{background:#242424;padding:14px;border-radius:8px}.ie-tile img{width:100%;aspect-ratio:1;object-fit:cover;height:auto}.ie-hero>img{width:100%;max-height:380px;object-fit:cover}.ie-identity{display:flex;gap:20px;align-items:center;flex-wrap:wrap;border-bottom:4px solid var(--ie-accent);padding:20px 0}.ie-identity img{width:140px;height:140px;object-fit:cover;border-radius:8px}.ie-social{display:flex;flex-wrap:wrap;gap:16px;margin:20px 0}
+
+/* Keep full player cards readable on phones, regardless of Design column settings. */
+@media (max-width: 767px) {
+  .ie-public.ie-profile .ie-section-discography > .ie-grid {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+  }
+  .ie-public.ie-profile .ie-section-discography > .ie-grid > .ie-tile {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  .ie-public.ie-profile .ie-section-discography .ie-player.ie-player-compact {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
+.ie-public .ie-release-card{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}.ie-public .ie-release-card h3,.ie-public .ie-release-card p{margin:.25rem 0}.ie-public .ie-release-play{position:relative;display:block;width:min(100%,var(--ied-art,180px));aspect-ratio:1;padding:0;border:0;border-radius:6px;background:#333;color:#fff;cursor:pointer;overflow:hidden}.ie-public .ie-release-play img{display:block;width:100%;height:100%;object-fit:cover}.ie-release-play-icon{position:absolute;right:8px;bottom:8px;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ie-accent,#d71920);color:white;font-size:20px}.ie-release-card.ie-release-active{outline:2px solid var(--ie-accent,#d71920);outline-offset:-2px}.ie-release-status{font-size:.85em}.ie-release-status:empty{display:none}.ie-release-play:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.ie-event-detail-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}.ie-event-detail-grid img{width:100%;height:auto;object-fit:contain}.ie-event-page input{display:block;width:100%;max-width:100%;box-sizing:border-box}.ie-event-page .ie-event-ticket{display:inline-block;background:var(--ie-accent);color:#fff;padding:12px 20px;text-decoration:none}.ie-event-card h3 a{color:inherit}.ie-event-card a:focus-visible{outline:2px solid currentColor;outline-offset:3px}@media(max-width:767px){.ie-event-detail-grid{grid-template-columns:1fr}}
+
+/* Compact event lineup, shared by event pages and widgets. */
+.ie-event-page .ie-event-lineup{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.ie-event-page .ie-event-lineup .ie-lineup-artist{display:inline-flex;align-items:center;gap:12px;max-width:100%;min-width:0;padding:8px 12px;background:rgba(128,128,128,.12);border-radius:8px;color:inherit;text-decoration:none}.ie-event-page .ie-event-lineup .ie-lineup-avatar{display:flex;align-items:center;justify-content:center;flex:0 0 64px;width:64px;height:64px;max-width:64px;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0}.ie-event-page .ie-lineup-placeholder{background:#555;color:#fff}.ie-event-page .ie-lineup-name{font-family:Arial,sans-serif;font-weight:600;font-size:16px;line-height:1.4;overflow-wrap:anywhere;min-width:0}.ie-event-page .ie-lineup-artist:hover .ie-lineup-name{text-decoration:underline}.ie-event-page .ie-lineup-artist:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* Compact event detail flyer; listing cards are unaffected. */
+.ie-event-page .ie-event-detail-grid{grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:24px;align-items:start}.ie-event-page .ie-event-detail-grid > div{min-width:0}.ie-event-page .ie-event-detail-grid > div:first-child > img.ie-event-flyer{display:block;width:100%;max-width:400px;height:auto;max-height:none;object-fit:contain}.ie-event-page .ie-event-detail-grid > div:empty{display:none}.ie-event-page .ie-event-detail-grid:has(> div:first-child:empty){grid-template-columns:minmax(0,1fr)}
+@media(max-width:1024px){.ie-event-page .ie-event-detail-grid{grid-template-columns:minmax(0,320px) minmax(0,1fr)}.ie-event-page .ie-event-detail-grid > div:first-child > img.ie-event-flyer{max-width:320px}}
+@media(max-width:767px){.ie-event-page .ie-event-detail-grid{grid-template-columns:minmax(0,1fr);gap:16px}.ie-event-page .ie-event-detail-grid > div:first-child > img.ie-event-flyer{max-width:280px;margin-inline:auto}}
+
+.ie-ticket-option{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #777}.ie-ticket-options{margin-top:16px}
+
+.ie-public .ie-appearance-list{display:grid;gap:10px}.ie-public .ie-appearance{display:flex;flex-direction:row;align-items:center;gap:14px;padding:10px;border-bottom:1px solid #7775;min-width:0}.ie-public .ie-appearance-art,.ie-public .ie-collaborator-photo{display:grid;place-items:center;flex:none;width:76px;height:76px;overflow:hidden;background:#444;color:#fff;font-size:28px}.ie-public .ie-appearance-art img,.ie-public .ie-collaborator-photo img{display:block;width:100%;height:100%;object-fit:cover;margin:0}.ie-public .ie-appearance-info{flex:1;min-width:0}.ie-public .ie-appearance-info h3,.ie-public .ie-appearance-info p{margin:3px 0;font-size:inherit;line-height:1.4}.ie-public .ie-appearance .ie-release-play{width:42px;height:42px;flex:none;border-radius:50%}.ie-public .ie-appearance .ie-release-play-icon{inset:0;width:100%;height:100%}.ie-public .ie-appearance .ie-release-status{font-size:11px}.ie-public .ie-collaborator-list{display:flex;flex-wrap:wrap;gap:20px}.ie-public a.ie-collaborator{display:flex;flex-direction:column;align-items:center;gap:8px;width:100px;text-align:center;text-decoration:none}.ie-public .ie-collaborator-photo{border-radius:50%}.ie-public a.ie-collaborator:hover{text-decoration:underline}@media(max-width:600px){.ie-public .ie-collaborator-photo,.ie-public .ie-appearance-art{width:60px;height:60px}.ie-public .ie-appearance{gap:8px;flex-wrap:wrap}.ie-public a.ie-collaborator{width:84px}}
+
+/* Event card navigation: distinct from ticket purchase actions. */
+.ie-event-card .ie-event-copy a.ie-event-details-link{display:flex;align-items:center;justify-content:center;gap:10px;box-sizing:border-box;width:100%;min-height:44px;margin-top:8px;padding:10px 16px;border:1px solid currentColor;border-radius:var(--iel-button_radius,6px);background:transparent;color:inherit;font-size:var(--iel-button_size,inherit);font-weight:700;line-height:1.4;text-align:center;text-decoration:none;transition:background-color .15s ease}
+.ie-event-card .ie-event-copy a.ie-event-details-link::after{content:"";width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);flex-shrink:0}
+.ie-event-card .ie-event-copy a.ie-event-details-link:hover{background:rgba(128,128,128,.18);color:inherit;text-decoration:none}
+.ie-event-card .ie-event-copy a.ie-event-details-link:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.ie-event-card .ie-event-copy a.ie-event-details-link{transition:none}}
+
+/* Theme containment: only Indie Empire surfaces. */
+.ie-public-main,.ie-public,.ie-event-page,.ie-event-card{box-sizing:border-box;min-width:0;max-width:100%}
+.ie-public-main{max-width:1200px;width:100%}
+.ie-public .ie-grid,.ie-public .ie-identity>div,.ie-event-card .ie-event-copy{min-width:0}
+.ie-public .ie-tile,.ie-event-card .ie-event-copy,.ie-event-page .ie-ticket-option{box-sizing:border-box;overflow-wrap:anywhere}
+.ie-public .ie-release-play,.ie-event-card .ie-event-details-link,.ie-event-page .ie-event-ticket{box-sizing:border-box;max-width:100%}
+.ie-public .ie-release-play{min-width:0;min-height:0;box-shadow:none;text-transform:none;letter-spacing:normal}
+.ie-public .ie-release-play img{margin:0}
+.ie-event-card .ie-event-copy a:not(.ie-event-ticket){overflow-wrap:anywhere}
+
+/* Artist profile presentation, scoped to native profile and EPK actions. */
+.ie-public.ie-profile .ie-profile-back{margin:0 0 18px;font-size:.9em}.ie-public.ie-profile .ie-hero>img{display:block;width:100%;border-radius:12px;aspect-ratio:3/1;object-fit:cover}.ie-public.ie-profile .ie-identity{border:0;padding:24px 0 8px;gap:24px;flex-wrap:nowrap}.ie-public.ie-profile .ie-identity img{flex:none;max-width:32%;object-fit:cover;border-radius:12px;border:2px solid var(--ie-accent)}.ie-public.ie-profile .ie-identity h1{font-size:clamp(28px,5vw,52px);line-height:1.1;margin:6px 0}.ie-public.ie-profile .ie-identity p{margin:6px 0}.ie-profile-kicker{font-size:.72em;letter-spacing:.15em;text-transform:uppercase;opacity:.75}.ie-public .ie-profile-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0 28px}.ie-public .ie-profile-actions a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 18px;border:1px solid currentColor;border-radius:8px;text-decoration:none;font-weight:600;box-sizing:border-box;line-height:1.3}.ie-public.ie-public .ie-profile-actions a.ie-epk-action{background:var(--ie-accent);color:#fff;border-color:var(--ie-accent);text-shadow:0 1px 3px #000;box-shadow:inset 0 0 0 100px rgba(0,0,0,.28)}.ie-public .ie-profile-actions a:hover{opacity:.85}.ie-public.ie-profile .ie-section-bio{line-height:1.75}.ie-public.ie-profile h2{border-bottom-width:1px;padding-bottom:12px;margin-top:32px}.ie-public.ie-profile .ie-tile{padding:16px}.ie-public.ie-profile .ie-release-card{gap:10px}.ie-public.ie-profile .ie-release-play{width:100%;max-width:var(--ied-art,240px)}@media(max-width:600px){.ie-public.ie-profile .ie-identity{gap:14px;align-items:center}.ie-public.ie-profile .ie-identity img{width:90px;height:90px}.ie-public.ie-profile .ie-profile-actions a{padding:10px 14px}.ie-public.ie-profile .ie-hero>img{aspect-ratio:2/1}}
+
+/* Featured appearances use a compact track control, not the album artwork button. */
+.ie-public.ie-profile .ie-appearance.ie-release-card{flex-direction:row;align-items:center;gap:12px}
+.ie-public.ie-profile .ie-appearance button.ie-release-play{display:grid;place-items:center;flex:0 0 44px!important;width:44px!important;min-width:44px!important;max-width:44px!important;height:44px!important;min-height:44px!important;max-height:44px!important;aspect-ratio:1/1;box-sizing:border-box;padding:0!important;margin:0;border:0;border-radius:50%!important;background:var(--ie-accent,#d71920);color:#fff;line-height:1;overflow:hidden}
+.ie-public.ie-profile .ie-appearance button.ie-release-play .ie-release-play-icon{position:static;display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:transparent;font-size:17px;line-height:1}
+.ie-public.ie-profile .ie-appearance button.ie-release-play:hover{filter:brightness(1.15)}

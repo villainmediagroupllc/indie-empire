@@ -1,0 +1,16 @@
+.ie-event-page[style*="--iel-"],.ie-event-card[style*="--iel-"],.iew-wrap[style*="--iel-"] .iew-cal-cell{background:var(--iew-bg,var(--iel-bg,#171717));color:var(--iew-text,var(--iel-text,#fff));border-radius:var(--iew-radius,var(--iel-radius,4px));font-size:var(--iew-font,var(--iel-size,16px))}
+.ie-event-page[style*="--iel-"] .ie-event-ticket,.ie-event-card[style*="--iel-"] .ie-event-ticket,.iew-wrap[style*="--iel-"] .iew-cal-nav button{background:var(--iew-button,var(--iel-button,#b91c1c));color:var(--iew-buttontext,#fff)}
+.ie-event-card[style*="--iel-"] .ie-event-date,.iew-wrap[style*="--iel-"] .iew-cal-cell a{color:var(--iew-accent,var(--iel-accent,#ff4545))}
+.ie-event-page[style*="--iel-"] .ie-event-detail-grid{grid-template-columns:minmax(0,var(--iel-desktop,400px)) minmax(0,1fr)}
+.ie-event-page[style*="--iel-"] .ie-event-detail-grid > div:first-child > img.ie-event-flyer{max-width:var(--iel-desktop,400px);border-radius:var(--iel-radius,0px)}
+@media(max-width:1024px){.ie-event-page[style*="--iel-"] .ie-event-detail-grid{grid-template-columns:minmax(0,var(--iel-tablet,320px)) minmax(0,1fr)}.ie-event-page[style*="--iel-"] .ie-event-detail-grid > div:first-child > img.ie-event-flyer{max-width:var(--iel-tablet,320px)}}
+@media(max-width:767px){.ie-event-page[style*="--iel-"] .ie-event-detail-grid{grid-template-columns:minmax(0,1fr)}.ie-event-page[style*="--iel-"] .ie-event-detail-grid > div:first-child > img.ie-event-flyer{max-width:var(--iel-mobile,280px)}}
+.ie-event-page[style*="--iel-font"],.ie-event-card[style*="--iel-font"]{font-family:var(--iel-font,inherit);box-shadow:var(--iel-shadow,none)}
+.ie-event-page h1,.ie-event-copy h3{font-size:var(--iel-title_size,revert-layer);font-weight:var(--iel-title_weight,revert-layer);letter-spacing:var(--iel-spacing,revert-layer)}
+.ie-event-page .ie-event-detail-grid{gap:var(--iel-gap,24px)}
+.ie-event-page .ie-event-detail-grid>div:first-child{order:var(--iel-flyer-order,0)}
+.ie-event-card .ie-event-copy{padding:var(--iew-pad,var(--iel-padding,16px))}
+.ie-event-page .ie-event-ticket,.ie-event-card .ie-event-ticket{border-radius:var(--iel-button_radius,4px);font-size:var(--iel-button_size,inherit)}
+.iel-about{display:var(--iel-about,block)}.iel-lineup{display:var(--iel-lineup,block)}.iel-share{display:var(--iel-share,block)}
+@media(max-width:1024px){.ie-event-page h1,.ie-event-copy h3{font-size:var(--iel-tablet_title,var(--iel-title_size,revert-layer))}}
+@media(max-width:767px){.ie-event-page h1,.ie-event-copy h3{font-size:var(--iel-mobile_title,var(--iel-title_size,revert-layer))}.ie-event-page .ie-event-detail-grid>div:first-child{order:0}}

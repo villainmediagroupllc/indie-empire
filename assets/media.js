@@ -1,0 +1,1 @@
+jQuery(function($){$('#ie-media-pick').on('click',function(){const frame=wp.media({title:wp.i18n.__('Select image or PDF', 'indie-empire'),multiple:false});frame.on('select',function(){$('#ie-media-file').val(frame.state().get('selection').first().id);});frame.open();});$('#ie-media-clear').on('click',function(){$('#ie-media-file').val('');});});

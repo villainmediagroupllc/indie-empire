@@ -1,0 +1,11 @@
+# Indie Empire 1.3.3.6.1 — Persistent Playback Restoration
+
+> Historical development snapshot. Statements below describe that build; for current provenance, maintainer and release status, see [RELEASE-VERIFICATION.md](RELEASE-VERIFICATION.md). Earlier limitations and review gaps are not automatically resolved.
+
+Baseline: exact 1.3.3.6 ZIP. Player JavaScript hashes match all 1.3.3.x packages through 1.3.3.6; 1.3.0.1 differs but has the same restrictive navigation logic. VMG 2.0.2 homepage and normal page main classes differ; Indie Empire public routes use different main IDs/classes. This is a source-confirmed fallback condition, not a confirmed live-site root cause.
+
+Changes: allow main ID/class changes when both documents have exactly one main, compatible parent wrappers, matching scripts and styles, and a persistent player. Keep full navigation for forms, Elementor regions, iframe, interactive blocks, WooCommerce transactional pages, unsafe URLs and incompatible assets. Compare script and stylesheet attributes and inline style content. Abort superseded requests; keep original audio object and queue. Console reports fixed fallback reason codes without URLs. No checkout, ticket, PHP logic, database or audio engine changes. No new dependencies or scanner exceptions.
+
+Limitations: deliberately conservative; Elementor pages, differing assets, and many ticket product pages still reload. No autoplay on reload. Main replacement does not refresh header/footer, metadata or third-party widget state; live theme testing required. No browser/WordPress runtime available. This is a targeted candidate fix, not a guarantee of continuous playback on every page. Existing release gates remain: jsQR provenance, retained PHPCS review, consent, security and compatibility matrices.
+
+QA: update and integrity; play from homepage then visit regular page, artist directory/profile, EPK, music library, event; back/forward; rapid navigation; queue, timestamp, volume, shuffle/repeat; one-click artwork; YouTube pause; Elementor and Gutenberg rendering; ticket product and checkout; external links and full reload fallback; Plugin Check all categories. If playback stops, capture console fallback reason and source/destination page types.

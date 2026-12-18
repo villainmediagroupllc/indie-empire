@@ -1,0 +1,15 @@
+.ie-public.ie-public{background:var(--ied-bg);color:var(--ied-fg);border-radius:var(--ied-radius);font-family:var(--ied-font)}.ie-public.ie-public h1,.ie-public.ie-public h2,.ie-public.ie-public h3,.ie-public.ie-public a{color:var(--ied-fg)}.ie-public.ie-public .ie-tile{background:var(--ied-tile);border-radius:var(--ied-radius)}.ie-public.ie-public .ie-grid{grid-template-columns:repeat(var(--ied-columns),minmax(0,1fr));gap:var(--ied-gap)}.ie-public.ie-public .ie-media-grid{grid-template-columns:repeat(var(--ied-gallery),minmax(0,1fr))}.ie-public.ie-public .ie-hero>img{max-height:var(--ied-hero)}.ie-public.ie-public .ie-identity img{width:var(--ied-portrait);height:var(--ied-portrait)}.ie-public.ie-public .ie-section-discography .ie-tile>img{max-width:var(--ied-art)}.ie-player.ie-player{background:var(--ied-player);color:var(--ied-player-fg);border-radius:var(--ied-radius)}.ie-player.ie-player h3,.ie-player.ie-player p{color:var(--ied-player-fg)}.ie-player.ie-player>img{max-width:var(--ied-art);height:auto}.ie-player.ie-player input[type=range]{accent-color:var(--ied-accent)}.ie-player.ie-player .ie-eq i{background:var(--ied-accent)}.ie-player.ie-player button[aria-pressed=true],.ie-player.ie-player button[aria-current=true]{background:var(--ied-accent)}.ie-player.ie-bottom{background:var(--ied-bottom);border-radius:0;border-top-color:var(--ied-accent)}@media(max-width:700px){.ie-public.ie-public .ie-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){.ie-public.ie-public .ie-grid{grid-template-columns:1fr}}
+.ie-public .ie-tile{min-width:0;box-sizing:border-box}.ie-public img,.ie-public video,.ie-public iframe{max-width:100%}.ie-public a:focus-visible{outline:2px solid currentColor;outline-offset:3px}@media(max-width:420px){.ie-public.ie-public .ie-grid,.ie-public.ie-public .ie-media-grid{grid-template-columns:minmax(0,1fr)}.ie-public .ie-identity img{max-width:100%;height:auto;aspect-ratio:1}}
+
+/* Discography is responsive to its own available width, including embedded profiles. */
+.ie-public.ie-profile .ie-section-discography { container-type: inline-size; }
+@media (max-width: 767px), (max-width: 1100px) and (pointer: coarse) {
+  .ie-public.ie-profile .ie-section-discography > .ie-grid { grid-template-columns: minmax(0, 1fr) !important; width: 100%; min-width: 0; }
+}
+@container (max-width: 767px) {
+  .ie-public.ie-profile .ie-section-discography > .ie-grid { grid-template-columns: minmax(0, 1fr) !important; width: 100%; min-width: 0; }
+}
+/* A lone release should not leave two empty grid columns. */
+.ie-public.ie-profile .ie-section-discography > .ie-grid > .ie-tile:only-child { grid-column: 1 / -1; }
+.ie-public.ie-profile .ie-section-discography > .ie-grid > .ie-tile { min-width: 0; width: 100%; max-width: 100%; box-sizing: border-box; }
+.ie-public.ie-profile .ie-section-discography .ie-player.ie-player-compact { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }

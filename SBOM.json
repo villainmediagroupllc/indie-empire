@@ -1,0 +1,75 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 7,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "Indie Empire",
+      "version": "1.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/villainmediagroupllc/indie-empire"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "jsQR",
+      "bom-ref": "local-jsqr",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bc40c8a15196236b2314db0856f72ca0b49980cd5413b8c852a7349f5fee0859"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cozmo/jsQR/tree/49a9633931fb8030ac2fc9cecc121d6e5a19f9a3"
+        },
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/jsqr/-/jsqr-1.4.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "indie-empire:provenance",
+          "value": "Official npm 1.4.0 package registry integrity verified; all 16 package files match pinned source; shipped JS and license byte-identical; fresh build not reproduced"
+        },
+        {
+          "name": "indie-empire:upstream-gitHead",
+          "value": "49a9633931fb8030ac2fc9cecc121d6e5a19f9a3"
+        },
+        {
+          "name": "indie-empire:npm-integrity",
+          "value": "sha512-dxLob7q65Xg2DvstYkRpkYtmKm2sPJ9oFhrhmudT1dZvNFFTlroai3AWSpLey/w5vMcLBXRgOJsbXpdN9HzU/A=="
+        },
+        {
+          "name": "indie-empire:npm-tarball-sha256",
+          "value": "b5299b37917a1fe7a8cab9dd5cc6b8accf82663add80abe5bf7761a921cc6602"
+        }
+      ],
+      "version": "1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:npm/jsqr@1.4.0"
+    }
+  ]
+}

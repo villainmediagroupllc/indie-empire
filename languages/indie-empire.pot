@@ -1,0 +1,489 @@
+# Translations template for Indie Empire.
+# Copyright (C) 2026 Villain Media Group
+# This file is distributed under the same license as the Indie Empire project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Indie Empire 1.4.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 04:27+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: includes/class-youtube.php:4
+msgid "YouTube Channels"
+msgstr ""
+
+#: includes/class-youtube.php:4
+msgid "YouTube channel"
+msgstr ""
+
+#: includes/class-checkin.php:10 includes/class-checkin.php:14
+#: includes/class-checkin.php:39 includes/class-compatibility.php:80
+#: includes/class-design.php:11 includes/class-event-backup.php:25
+#: includes/class-event-backup.php:27 includes/class-health.php:24
+#: includes/class-live-design.php:16 includes/class-mail.php:16
+#: includes/class-mail.php:23 includes/class-migration.php:42
+#: includes/class-player.php:7 includes/class-privacy.php:76
+#: includes/class-ticket-index.php:16 includes/class-ticket-issuance.php:18
+#: includes/class-ticket-issuance.php:34 includes/class-ticket-reports.php:33
+#: includes/class-tools.php:22 includes/class-youtube.php:29
+msgid "Forbidden"
+msgstr ""
+
+#: includes/class-youtube.php:32
+msgid "Invalid API key."
+msgstr ""
+
+#: includes/class-youtube.php:32
+msgid "Encryption unavailable; existing API key retained."
+msgstr ""
+
+#: includes/class-privacy.php:15
+msgid "Empire Privacy Center"
+msgstr ""
+
+#: includes/class-privacy.php:15
+msgid "Privacy Center"
+msgstr ""
+
+#: includes/class-checkin.php:10 includes/class-checkin.php:39
+#: includes/class-event-backup.php:25 includes/class-live-design.php:16
+#: includes/class-mail.php:16 includes/class-mail.php:23
+#: includes/class-privacy.php:77 includes/class-ticket-index.php:16
+#: includes/class-ticket-issuance.php:18
+msgid "POST required"
+msgstr ""
+
+#: includes/class-privacy.php:80
+msgid "Invalid retention period"
+msgstr ""
+
+#: includes/class-live-design.php:4
+msgid "Empire Live Design"
+msgstr ""
+
+#: includes/class-live-design.php:4
+msgid "Live Design"
+msgstr ""
+
+#: includes/class-live-design.php:4
+msgid "Event design override"
+msgstr ""
+
+#: includes/class-public.php:11
+msgid "Public profiles"
+msgstr ""
+
+#: includes/class-setup.php:11
+msgid "Empire Setup"
+msgstr ""
+
+#: includes/class-setup.php:11
+msgid "Setup & Identity"
+msgstr ""
+
+#: includes/class-admin.php:90 includes/class-integrity.php:37
+#: includes/class-modules.php:22 includes/class-modules.php:34
+#: includes/class-setup.php:24 includes/class-setup.php:36
+msgid "Access denied."
+msgstr ""
+
+#: includes/class-health.php:24
+msgid "Invalid maintenance request."
+msgstr ""
+
+#: includes/class-music.php:12
+msgid "Empire Music"
+msgstr ""
+
+#: includes/class-music.php:12
+msgid "Release"
+msgstr ""
+
+#: includes/class-music.php:12
+msgid "Music"
+msgstr ""
+
+#: includes/class-music.php:12
+msgid "Add Release"
+msgstr ""
+
+#: includes/class-music.php:12
+msgid "Edit Release"
+msgstr ""
+
+#: includes/class-music.php:14
+msgid "Release details & tracks"
+msgstr ""
+
+#: includes/class-press.php:5
+msgid "Empire Press — EPK"
+msgstr ""
+
+#: includes/class-modules.php:20
+msgid "Empire Modules"
+msgstr ""
+
+#: includes/class-modules.php:20
+msgid "Modules"
+msgstr ""
+
+#: includes/class-core.php:8
+msgid ""
+"Network-wide activation is not supported in this release. Activate on an "
+"individual site."
+msgstr ""
+
+#: includes/class-integrations.php:30
+msgid "Empire Integrations"
+msgstr ""
+
+#: includes/class-integrations.php:30
+msgid "Integrations"
+msgstr ""
+
+#: includes/class-ticket-issuance.php:6
+msgid "Ticket confirmations"
+msgstr ""
+
+#: includes/class-ticket-issuance.php:34
+msgid "Order unavailable"
+msgstr ""
+
+#: includes/class-ticket-issuance.php:34
+msgid "No valid issued tickets"
+msgstr ""
+
+#: includes/class-ticket-issuance.php:38
+msgid "Unavailable"
+msgstr ""
+
+#: includes/class-ticket-issuance.php:44
+msgid "Ticket unavailable."
+msgstr ""
+
+#: includes/class-ticket-index.php:14
+msgid "Ticket Diagnostics"
+msgstr ""
+
+#: includes/class-ticket-index.php:16
+msgid "WooCommerce unavailable"
+msgstr ""
+
+#: includes/class-ticket-reports.php:5
+msgid "Empire Ticket Sales"
+msgstr ""
+
+#: includes/class-ticket-reports.php:5
+msgid "Ticket Sales"
+msgstr ""
+
+#: includes/class-ticket-reports.php:9
+msgid "Invalid date range"
+msgstr ""
+
+#: includes/class-ticket-reports.php:15
+msgid "Invalid admission batch size"
+msgstr ""
+
+#: includes/class-ticket-reports.php:17
+msgid "Admission report query failed"
+msgstr ""
+
+#: includes/class-ticket-reports.php:33
+msgid "Invalid report"
+msgstr ""
+
+#: includes/class-ticket-reports.php:33
+msgid "Report exceeds scan limit; export blocked to avoid incomplete figures."
+msgstr ""
+
+#: includes/class-design.php:10
+msgid "Empire Design"
+msgstr ""
+
+#: includes/class-design.php:10
+msgid "Design"
+msgstr ""
+
+#: includes/class-roster.php:18
+msgid "Empire Roster"
+msgstr ""
+
+#: includes/class-roster.php:18
+msgid "Artist"
+msgstr ""
+
+#: includes/class-roster.php:18
+msgid "Roster"
+msgstr ""
+
+#: includes/class-roster.php:18
+msgid "Add Artist"
+msgstr ""
+
+#: includes/class-roster.php:18
+msgid "Edit Artist"
+msgstr ""
+
+#: includes/class-roster.php:18
+msgid "Search Artists"
+msgstr ""
+
+#: includes/class-roster.php:18
+msgid "No artists found"
+msgstr ""
+
+#: includes/class-roster.php:26
+msgid "Artist identity & biography"
+msgstr ""
+
+#: includes/class-roster.php:27
+msgid "Group memberships"
+msgstr ""
+
+#: includes/class-roster.php:28
+msgid "Artist photography"
+msgstr ""
+
+#: includes/class-live.php:7
+msgid "Empire Live — Event details"
+msgstr ""
+
+#: includes/class-live.php:8
+msgid "Empire Live"
+msgstr ""
+
+#: includes/class-live.php:8
+msgid "Event"
+msgstr ""
+
+#: includes/class-live.php:8
+msgid "Events"
+msgstr ""
+
+#: includes/class-live.php:8
+msgid "Add event"
+msgstr ""
+
+#: includes/class-live.php:8
+msgid "Edit event"
+msgstr ""
+
+#: includes/class-mail.php:15
+msgid "Empire Mail"
+msgstr ""
+
+#: includes/class-tickets.php:5
+msgid "Empire Tickets — WooCommerce products"
+msgstr ""
+
+#: includes/class-checkin.php:8
+msgid "Empire Check-In"
+msgstr ""
+
+#: includes/class-checkin.php:10
+msgid "Invalid staff"
+msgstr ""
+
+#: includes/class-checkin.php:39
+msgid "Invalid ticket"
+msgstr ""
+
+#: includes/class-checkin.php:41
+msgid "Busy. Retry."
+msgstr ""
+
+#: includes/class-checkin.php:45
+msgid "Reversal failed or ticket already reset."
+msgstr ""
+
+#: includes/class-relationships.php:9
+msgid "Artist relationships — saved records"
+msgstr ""
+
+#: includes/class-relationships.php:10
+msgid "Linked artists — saved records"
+msgstr ""
+
+#: includes/class-integrity.php:52
+msgid "Empire File Integrity"
+msgstr ""
+
+#: includes/class-integrity.php:52
+msgid "File Integrity"
+msgstr ""
+
+#: includes/class-player.php:10
+msgid "Player"
+msgstr ""
+
+#: includes/class-admin.php:82
+msgid "Empire HQ"
+msgstr ""
+
+#: includes/class-admin.php:82
+msgid "Indie Empire"
+msgstr ""
+
+#: includes/class-tools.php:7
+msgid "Empire Tools"
+msgstr ""
+
+#: includes/class-tools.php:7
+msgid "Tools"
+msgstr ""
+
+#: includes/class-tools.php:22
+msgid "Select at least one content category."
+msgstr ""
+
+#: includes/class-tools.php:22
+msgid "ZIP support is unavailable. Select JSON metadata instead."
+msgstr ""
+
+#: includes/class-tools.php:23
+msgid "Unable to create temporary export."
+msgstr ""
+
+#: includes/class-tools.php:23
+msgid "Unsafe export permissions."
+msgstr ""
+
+#: includes/class-tools.php:23
+msgid "Unable to open ZIP."
+msgstr ""
+
+#: includes/class-tools.php:24
+msgid "Unable to encode export."
+msgstr ""
+
+#: includes/class-tools.php:24
+msgid "Unable to finish ZIP."
+msgstr ""
+
+#: includes/class-tools.php:24
+msgid "Empty ZIP export."
+msgstr ""
+
+#: includes/class-tools.php:25
+msgid "Unable to send download: headers already sent."
+msgstr ""
+
+#: includes/class-event-backup.php:5
+msgid "Event Migration"
+msgstr ""
+
+#: includes/class-event-backup.php:25
+msgid "Acknowledgment required"
+msgstr ""
+
+#: includes/class-event-backup.php:25
+msgid "Snapshot encoding failed"
+msgstr ""
+
+#: includes/class-event-backup.php:25
+msgid "Snapshot exceeds 16 MiB validation limit."
+msgstr ""
+
+#: includes/class-event-backup.php:25
+msgid "Unable to send snapshot."
+msgstr ""
+
+#: includes/class-event-backup.php:31
+msgid "Invalid upload"
+msgstr ""
+
+#: includes/class-event-backup.php:31
+msgid "Invalid upload or snapshot exceeds 16 MiB"
+msgstr ""
+
+#: includes/class-event-backup.php:32
+msgid "Invalid snapshot format"
+msgstr ""
+
+#: includes/class-event-backup.php:33
+msgid "Invalid snapshot collection"
+msgstr ""
+
+#: includes/class-media.php:6
+msgid "Media details"
+msgstr ""
+
+#: includes/class-media.php:7
+msgid "Empire Media"
+msgstr ""
+
+#: includes/class-media.php:7
+msgid "Media asset"
+msgstr ""
+
+#: includes/class-media.php:7
+msgid "Media"
+msgstr ""
+
+#: includes/class-media.php:7
+msgid "Add media asset"
+msgstr ""
+
+#: assets/design-admin.js:1
+msgid "Restore default appearance settings? Your content will not be deleted."
+msgstr ""
+
+#: assets/music.js:1
+msgid "Select media"
+msgstr ""
+
+#: assets/music.js:1
+msgid "No file selected"
+msgstr ""
+
+#: assets/music.js:1
+msgid "Remove extra tracks before saving a Single."
+msgstr ""
+
+#: assets/live-design-admin.js:1
+msgid "Reset global event design settings? Individual event overrides will remain."
+msgstr ""
+
+#: assets/live-design-admin.js:1
+msgid "Choose organizer or scanner logo"
+msgstr ""
+
+#: assets/media.js:1
+msgid "Select image or PDF"
+msgstr ""
+
+#: assets/press.js:1
+msgid "Select press files"
+msgstr ""
+
+#: assets/roster.js:1
+msgid "Select artist image"
+msgstr ""
+
+#: assets/integrations-admin.js:1
+msgid "Copied"
+msgstr ""
+
+#: assets/integrations-admin.js:1
+msgid "Select and copy code manually"
+msgstr ""
+
+
+#: includes/class-migration.php:27
+#, php-format
+msgid "Unresolved custom EPK PDF attachment: %d"
+msgstr ""
+
+#: includes/class-migration.php:30
+msgid "PDF-only EPK unpublished because its PDF was not restored. Select a PDF and publish it again."
+msgstr ""
